@@ -10,9 +10,9 @@
     "licenseInfo": "Apache Software License",
     "url": "https://www.dataiku.com/dss/plugins/info/azure-cognitive-services-nlp.html",
     "tags": [
-      "Microsoft Azure",
-      "Cloud",
-      "NLP"
+      "NLP",
+      "Microsoft",
+      "Azure"
     ],
     "supportLevel": "TIER2_SUPPORT"
   }
